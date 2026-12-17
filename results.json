@@ -1,0 +1,18 @@
+{
+  "question": "Did Oregon's self-service gasoline reform reduce gas-station employment?",
+  "design": "Difference-in-Differences",
+  "estimand": "Average treatment effect on Oregon",
+  "policy_date": "2023-08-01",
+  "estimate_log": -0.07408733109485653,
+  "se_log": 0.005293974359413674,
+  "effect_pct": -7.140940453324178,
+  "ci_low_pct": -8.099482069702118,
+  "ci_high_pct": -6.172401047477573,
+  "pre_policy_jobs": 11192.421052631578,
+  "jobs_effect": -799.2441226537402,
+  "pretrend_adjusted_pct": -5.856415807173453,
+  "placebo_p": 0.05,
+  "robustness_value": 0.37588500765253857,
+  "n": 960,
+  "states": 20
+}
