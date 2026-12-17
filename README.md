@@ -37,7 +37,7 @@ The dashboard allows users to change assumptions about employment effects and vi
 
 ## Video Presentation
 
-[Watch the Five-Minute Recommendation Brief](INSERT_YOUTUBE_URL)
+[Watch the Five-Minute Recommendation Brief](https://youtu.be/IRAk7s9A6Yg?utm_source=chatgpt.com)
 
 ## Adversarial Q&A
 
